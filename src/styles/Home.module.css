@@ -1,0 +1,93 @@
+.hero{
+    justify-content: center;
+    height: 100vh;
+}
+
+.hero h1{
+    font-size: 4rem;
+    margin-bottom: 20px;
+    margin-bottom: 50px;
+}
+
+.hero h2{
+    color: #d0d0d0;
+    margin-bottom: 150px;
+    font-size: 2rem;
+}
+
+.heroCTA{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.getStartedBtn{
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.viewExampleBtn{
+    color: var(--foreground);
+    font-size: 1.2rem;
+}
+
+/* ========== How it works ========== */
+.howitworks{
+    gap: 100px;
+}
+
+.howitworks h1{
+    font-size: 4rem;
+    margin-bottom: 20px;
+    margin-bottom: 50px;
+}
+
+.hiwContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hiwElement{
+    width: 250px;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #262937;
+    border-radius: 25px;
+}
+
+.hiwElementIcon{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10rem;
+    color: var(--primary);
+}
+
+.hiwElementText{
+    width: 100%;
+    height: 20%;
+    font-size: 1.2rem;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+}
+
+.hiwLine{
+    width: 50px;
+    height: 10px;
+    background-color: #262937;
+}

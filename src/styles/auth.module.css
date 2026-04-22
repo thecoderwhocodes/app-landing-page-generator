@@ -1,0 +1,73 @@
+.authContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.authContainer h1{
+    color: var(--foreground);
+}
+
+.authContainer h1 span{
+    color: var(--primary);
+}
+
+.authForm{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.authFormInputs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.authFormInput{
+    width: 350px;
+    border-radius: 5px;
+    height: 40px;
+    padding-left: 15px;
+    border: 2px solid transparent;
+    box-shadow: rgba(0, 0, 0, 0.2) 0px 0px 24px;
+    background-color: #262937;
+}
+
+.authFormInput:hover{
+    border: 2px solid var(--primary);
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 0px 24px;
+}
+
+.authFormBtn{
+    height: 45px;
+    padding: 0 25px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: rgba(0, 0, 0, 0.2) 0px 0px 24px;
+    background-color: #262937;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.authFormBtn:hover{
+    background-color: var(--primary);
+    transform: scale(1.1);
+}
+
+.authFormLink{
+    color: var(--foreground);
+    cursor: pointer;
+}
+
+.authFormLink:hover{
+    color: #fff;
+}
